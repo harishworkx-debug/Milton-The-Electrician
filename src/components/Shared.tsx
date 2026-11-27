@@ -130,14 +130,14 @@ export function GoogleMap() {
   return (
     <div className="rounded-2xl overflow-hidden border border-slate-800 shadow-xl">
       <iframe
-        title="Milton The Electrician — 5151 W Pico Blvd #335, Los Angeles, CA 90019"
+        title="Milton The Electrician"
         src={MAPS_EMBED_URL}
         width="100%"
-        height="380"
+        height="450"
         style={{ border: 0 }}
         loading="lazy"
         allowFullScreen
-        referrerPolicy="no-referrer-when-downgrade"
+        referrerPolicy="strict-origin-when-cross-origin"
       />
       <div className="bg-slate-900 px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div className="flex items-start gap-2.5">

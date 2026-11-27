@@ -13,4 +13,4 @@ export const REVIEW_COUNT = 4;
 export const MAPS_SHARE_URL = 'https://maps.app.goo.gl/1EhHRKyaB3xqN77E7';
 export const MAPS_DIRECTIONS_URL = 'https://maps.app.goo.gl/1EhHRKyaB3xqN77E7';
 export const MAPS_EMBED_URL =
-  'https://www.google.com/maps?q=5151+W+Pico+Blvd+%23335,+Los+Angeles,+CA+90019&output=embed';
+  'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.8201444977026!2d-118.35326318903306!3d34.048484417816915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2b98a44aef475%3A0x6fbdeb07b11799a7!2sMilton%20The%20Electrician!5e0!3m2!1sen!2sin!4v1795786125419!5m2!1sen!2sin';
