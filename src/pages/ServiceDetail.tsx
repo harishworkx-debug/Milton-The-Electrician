@@ -98,7 +98,7 @@ export default function ServiceDetail() {
                 className="shrink-0 inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-yellow-400 text-slate-950 font-extrabold hover:bg-yellow-300 hover:scale-[1.02] active:scale-95 transition-all"
               >
                 <Phone className="w-5 h-5 fill-slate-950" />
-                ({PHONE_DISPLAY.slice(1, 4)}) {PHONE_DISPLAY.slice(5, 8)}-{PHONE_DISPLAY.slice(9)}
+                {PHONE_DISPLAY}
               </a>
             </div>
 

@@ -269,7 +269,7 @@ export function PageHero({
             className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-yellow-400 text-slate-950 font-extrabold text-base shadow-lg shadow-yellow-400/20 hover:bg-yellow-300 hover:scale-[1.02] active:scale-95 transition-all"
           >
             <Phone className="w-5 h-5 fill-slate-950" />
-            Call ({PHONE_DISPLAY.slice(1, 4)}) {PHONE_DISPLAY.slice(5, 8)}-{PHONE_DISPLAY.slice(9)}
+            Call {PHONE_DISPLAY}
           </a>
           <Link
             to="/contact"

@@ -67,7 +67,7 @@ export default function AreaDetail() {
             <p className="text-slate-400 text-sm mb-14">
               Looking for a specific service in {area.name}? Explore{' '}
               <Link to="/services" className="text-yellow-400 font-semibold hover:underline">all electrical services</Link>{' '}
-              or call ({PHONE_DISPLAY.slice(1, 4)}) {PHONE_DISPLAY.slice(5, 8)}-{PHONE_DISPLAY.slice(9)}.
+              or call {PHONE_DISPLAY}.
             </p>
 
             <h2 className="text-2xl sm:text-3xl font-black text-white mb-6">Local Electrical Notes for {area.name}</h2>
@@ -90,7 +90,7 @@ export default function AreaDetail() {
                 className="shrink-0 inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-yellow-400 text-slate-950 font-extrabold hover:bg-yellow-300 hover:scale-[1.02] active:scale-95 transition-all"
               >
                 <Phone className="w-5 h-5 fill-slate-950" />
-                ({PHONE_DISPLAY.slice(1, 4)}) {PHONE_DISPLAY.slice(5, 8)}-{PHONE_DISPLAY.slice(9)}
+                {PHONE_DISPLAY}
               </a>
             </div>
 

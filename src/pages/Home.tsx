@@ -124,7 +124,7 @@ export default function Home() {
                 className="inline-flex items-center justify-center gap-3 px-8 py-4 sm:py-5 rounded-2xl bg-yellow-400 text-slate-950 font-black text-lg sm:text-xl shadow-2xl shadow-yellow-400/25 hover:bg-yellow-300 hover:scale-[1.02] active:scale-[0.98] transition-all group"
               >
                 <PhoneCall className="w-6 h-6 fill-slate-950 group-hover:rotate-12 transition-transform" />
-                Call ({PHONE_DISPLAY.slice(1, 4)}) {PHONE_DISPLAY.slice(5, 8)}-{PHONE_DISPLAY.slice(9)}
+                Call {PHONE_DISPLAY}
               </a>
               <Link
                 to="/services"
