@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom electric pulse and subtle glow effects */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(250, 204, 21, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(250, 204, 21, 0.7);
+  }
+}
+
+.glow-amber {
+  animation: pulseGlow 2.8s infinite ease-in-out;
+}
