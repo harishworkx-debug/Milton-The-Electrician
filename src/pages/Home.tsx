@@ -1,8 +1,9 @@
 import { Link } from 'react-router-dom';
 import { PhoneCall, ShieldCheck, Award, ThumbsUp, SearchCheck, MapPin, Star } from 'lucide-react';
-import { PHONE_TEL, PHONE_DISPLAY, BUSINESS_ADDRESS } from '../data/business';
+import { PHONE_TEL, PHONE_DISPLAY, BUSINESS_ADDRESS, MAPS_SHARE_URL } from '../data/business';
 import { services } from '../data/services';
 import { serviceAreas } from '../data/serviceAreas';
+import { customerReviews } from '../data/reviews';
 import Seo, { localBusinessSchema, websiteSchema, breadcrumbSchema } from '../components/Seo';
 import { SectionHeading, CallCta, FaqAccordion, GoogleMap, RatingBadge, ServiceCard, AreaCard } from '../components/Shared';
 
@@ -230,34 +231,73 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Customer Reviews"
-            title={`${'5.0'} Stars on Google`}
-            sub="Real ratings from real customers. Read every verified review on our Google Business Profile."
+            title="5.0 Stars on Google"
+            sub="Real ratings from real customers. Read verified reviews on our Google Business Profile."
           />
-          <div className="max-w-2xl mx-auto text-center">
-            <div className="p-8 rounded-2xl bg-slate-900/70 border border-slate-800">
-              <div className="flex justify-center gap-1 mb-4">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-7 h-7 fill-yellow-400 text-yellow-400" />
-                ))}
-              </div>
-              <div className="text-5xl font-black text-white mb-2">5.0</div>
-              <p className="text-slate-400 mb-6">Based on 4 Google reviews</p>
+          
+          {/* Top Score Banner */}
+          <div className="max-w-xl mx-auto text-center mb-12 p-6 rounded-2xl bg-slate-900/60 border border-slate-800">
+            <div className="flex justify-center gap-1 mb-3">
+              {[...Array(5)].map((_, i) => (
+                <Star key={i} className="w-6 h-6 fill-yellow-400 text-yellow-400" />
+              ))}
+            </div>
+            <div className="text-4xl font-black text-white mb-1">5.0 / 5.0</div>
+            <p className="text-slate-400 text-sm mb-4">Based on 4 verified Google reviews</p>
+            <div className="flex justify-center gap-3">
               <a
-                href="https://maps.app.goo.gl/1EhHRKyaB3xqN77E7"
+                href={MAPS_SHARE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-yellow-400 text-slate-950 font-extrabold hover:bg-yellow-300 transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-yellow-400 text-slate-950 font-bold text-sm hover:bg-yellow-300 transition-colors"
               >
                 <MapPin className="w-4 h-4" />
-                Read Reviews on Google
+                Google Reviews
               </a>
-            </div>
-            <div className="mt-6">
-              <Link to="/reviews" className="text-yellow-400 font-bold hover:text-yellow-300 transition-colors">
-                See Our Reviews Page →
+              <Link
+                to="/reviews"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white font-bold text-sm hover:border-yellow-400/40 hover:text-yellow-400 transition-colors"
+              >
+                All Reviews Page →
               </Link>
             </div>
           </div>
+
+          {/* Cards Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {customerReviews.map((rev) => (
+              <div
+                key={rev.id}
+                className="p-6 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-yellow-400/30 transition-all flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-3 mb-3">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded-full bg-yellow-400/10 text-yellow-400 font-bold flex items-center justify-center text-sm border border-yellow-400/30">
+                        {rev.author.charAt(0)}
+                      </div>
+                      <div>
+                        <div className="font-bold text-white text-sm">{rev.author}</div>
+                        <div className="text-xs text-slate-400">{rev.date}</div>
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-0.5">
+                      {[...Array(rev.rating)].map((_, i) => (
+                        <Star key={i} className="w-3.5 h-3.5 fill-yellow-400 text-yellow-400" />
+                      ))}
+                    </div>
+                  </div>
+                  <p className="text-slate-300 text-sm leading-relaxed italic">
+                    "{rev.content}"
+                  </p>
+                </div>
+                <div className="mt-4 pt-3 border-t border-slate-800/80 text-xs text-yellow-400/90 font-medium">
+                  Verified Google Review
+                </div>
+              </div>
+            ))}
+          </div>
+
         </div>
       </section>
 
