@@ -1,14 +1,11 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Header, Footer, StickyCallBar } from './components/Layout';
-import { services } from './data/services';
-import { serviceAreas } from './data/serviceAreas';
 import ScrollToTop from './components/ScrollToTop';
 import Home from './pages/Home';
 import About from './pages/About';
 import Services from './pages/Services';
 import ServiceAreas from './pages/ServiceAreas';
-import ServiceDetail from './pages/ServiceDetail';
-import AreaDetail from './pages/AreaDetail';
+import ServiceOrAreaDetail from './pages/ServiceOrAreaDetail';
 import Reviews from './pages/Reviews';
 import Contact from './pages/Contact';
 import PrivacyPolicy from './pages/PrivacyPolicy';
@@ -28,12 +25,7 @@ export default function App() {
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
             <Route path="/service-areas" element={<ServiceAreas />} />
-            {services.map((s) => (
-              <Route key={s.slug} path={`/${s.slug}`} element={<ServiceDetail />} />
-            ))}
-            {serviceAreas.map((a) => (
-              <Route key={a.slug} path={`/${a.slug}`} element={<AreaDetail />} />
-            ))}
+            <Route path="/:slug" element={<ServiceOrAreaDetail />} />
             <Route path="/reviews" element={<Reviews />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
