@@ -11,5 +11,6 @@ export const ADDRESS_ZIP = '90019';
 export const RATING = 5.0;
 export const REVIEW_COUNT = 4;
 export const MAPS_SHARE_URL = 'https://maps.app.goo.gl/1EhHRKyaB3xqN77E7';
+export const MAPS_DIRECTIONS_URL = 'https://maps.app.goo.gl/1EhHRKyaB3xqN77E7';
 export const MAPS_EMBED_URL =
   'https://www.google.com/maps?q=5151+W+Pico+Blvd+%23335,+Los+Angeles,+CA+90019&output=embed';

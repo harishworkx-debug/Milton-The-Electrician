@@ -284,23 +284,4 @@ export function StickyCallBar() {
   );
 }
 
-export function Breadcrumbs({ items }: { items: { name: string; to?: string }[] }) {
-  return (
-    <nav aria-label="Breadcrumb" className="mb-6">
-      <ol className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm">
-        {items.map((item, i) => (
-          <li key={i} className="flex items-center gap-1.5">
-            {i > 0 && <span className="text-slate-600">/</span>}
-            {item.to ? (
-              <Link to={item.to} className="text-slate-400 hover:text-yellow-400 transition-colors">
-                {item.name}
-              </Link>
-            ) : (
-              <span className="text-yellow-400 font-semibold">{item.name}</span>
-            )}
-          </li>
-        ))}
-      </ol>
-    </nav>
-  );
-}
+

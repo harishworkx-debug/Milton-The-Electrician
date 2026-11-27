@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom';
-import { Phone, PhoneCall, ShieldCheck, Award, ThumbsUp, SearchCheck, MapPin, Star, CheckCircle2 } from 'lucide-react';
+import { PhoneCall, ShieldCheck, Award, ThumbsUp, SearchCheck, MapPin, Star } from 'lucide-react';
 import { PHONE_TEL, PHONE_DISPLAY, BUSINESS_ADDRESS } from '../data/business';
 import { services } from '../data/services';
 import { serviceAreas } from '../data/serviceAreas';
 import Seo, { localBusinessSchema, websiteSchema, breadcrumbSchema } from '../components/Seo';
-import { SectionHeading, CallCta, FaqAccordion, GoogleMap, RatingBadge, ServiceCard, AreaCard, ServiceIcon } from '../components/Shared';
+import { SectionHeading, CallCta, FaqAccordion, GoogleMap, RatingBadge, ServiceCard, AreaCard } from '../components/Shared';
 
 const homeFaqs = [
   {
