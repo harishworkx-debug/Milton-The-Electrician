@@ -10,7 +10,7 @@ export default function ServiceAreas() {
     <>
       <Seo
         title="Electrical Service Areas — Los Angeles & Nearby | Milton The Electrician"
-        description="Milton The Electrician serves Los Angeles, CA and nearby communities including Beverly Hills, Santa Monica, Culver City, West Hollywood, Koreatown, and more. Call (424) 512-1540."
+        description="Milton The Electrician serves Los Angeles, CA and nearby communities including Beverly Hills, Santa Monica, Culver City, West Hollywood, Koreatown, and more. Call (424) 437-1333."
         canonical="/service-areas"
         schema={[
           webPageSchema('Electrical Service Areas', 'Electrical service areas for Milton The Electrician — Los Angeles and nearby communities.', '/service-areas'),
@@ -22,7 +22,7 @@ export default function ServiceAreas() {
       />
       <PageHero
         h1="Electrical Service Areas"
-        sub="Milton The Electrician is based in Los Angeles, CA and provides professional electrical services across the city and nearby communities. Call (424) 512-1540 to confirm availability for your address."
+        sub="Milton The Electrician is based in Los Angeles, CA and provides professional electrical services across the city and nearby communities. Call (424) 437-1333 to confirm availability for your address."
         breadcrumbs={[{ name: 'Home', to: '/' }, { name: 'Service Areas' }]}
       />
 
@@ -61,7 +61,7 @@ export default function ServiceAreas() {
               href={PHONE_TEL}
               className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-yellow-400 text-slate-950 font-extrabold hover:bg-yellow-300 transition-colors"
             >
-              Call (424) 512-1540
+              Call (424) 437-1333
             </a>
           </div>
         </div>

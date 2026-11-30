@@ -1,8 +1,8 @@
 export const SITE_URL = 'https://www.miltontheelectrician.co';
 export const BUSINESS_NAME = 'Milton The Electrician';
-export const PHONE_DISPLAY = '(424) 512-1540';
-export const PHONE_TEL = 'tel:+14245121540';
-export const PHONE_RAW = '4245121540';
+export const PHONE_DISPLAY = '(424) 437-1333';
+export const PHONE_TEL = 'tel:+14244371333';
+export const PHONE_RAW = '4244371333';
 export const BUSINESS_ADDRESS = '5151 W Pico Blvd #335, Los Angeles, CA 90019, United States';
 export const ADDRESS_STREET = '5151 W Pico Blvd #335';
 export const ADDRESS_CITY = 'Los Angeles';

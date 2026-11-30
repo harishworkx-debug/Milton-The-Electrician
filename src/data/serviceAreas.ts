@@ -21,7 +21,7 @@ export const serviceAreas: ServiceArea[] = [
     name: 'Beverly Hills',
     title: 'Electrician in Beverly Hills, CA | Milton The Electrician',
     description:
-      'Professional electrician serving Beverly Hills, CA — electrical repair, panel upgrades, lighting installation, and more. Call Milton The Electrician at (424) 512-1540.',
+      'Professional electrician serving Beverly Hills, CA — electrical repair, panel upgrades, lighting installation, and more. Call Milton The Electrician at (424) 437-1333.',
     h1: 'Electrician in Beverly Hills, CA',
     intro:
       'Beverly Hills homes range from Golden Age estates to sleek modern rebuilds, and both bring real electrical demands — whole-home automation, statement lighting, EV charging, and aging infrastructure behind beautiful walls. Milton The Electrician provides professional electrical services for Beverly Hills properties, with the care and clean workmanship these homes deserve.',
@@ -35,7 +35,7 @@ export const serviceAreas: ServiceArea[] = [
     faqs: [
       {
         q: 'Do you serve homes throughout Beverly Hills?',
-        a: 'Yes — call (424) 512-1540 to confirm availability for your specific address and schedule service.',
+        a: 'Yes — call (424) 437-1333 to confirm availability for your specific address and schedule service.',
       },
       {
         q: 'Can you work on older estate properties?',
@@ -56,7 +56,7 @@ export const serviceAreas: ServiceArea[] = [
     name: 'Santa Monica',
     title: 'Electrician in Santa Monica, CA | Milton The Electrician',
     description:
-      'Professional electrician serving Santa Monica, CA — electrical repair, lighting, EV chargers, panel work, and more. Call Milton The Electrician at (424) 512-1540.',
+      'Professional electrician serving Santa Monica, CA — electrical repair, lighting, EV chargers, panel work, and more. Call Milton The Electrician at (424) 437-1333.',
     h1: 'Electrician in Santa Monica, CA',
     intro:
       'From craftsmen bungalows near Wilshire Blvd to coastal condos, Santa Monica homes mix character with modern electrical demands. Salt air is hard on outdoor equipment, older homes hide outdated wiring, and EV adoption here is among the highest in the state. Milton The Electrician provides professional electrical services throughout Santa Monica, CA.',
@@ -70,7 +70,7 @@ export const serviceAreas: ServiceArea[] = [
     faqs: [
       {
         q: 'Do you serve all Santa Monica neighborhoods?',
-        a: 'We serve addresses throughout Santa Monica — call (424) 512-1540 to confirm availability for your address.',
+        a: 'We serve addresses throughout Santa Monica — call (424) 437-1333 to confirm availability for your address.',
       },
       {
         q: 'Does coastal air really affect electrical equipment?',
@@ -91,7 +91,7 @@ export const serviceAreas: ServiceArea[] = [
     name: 'Culver City',
     title: 'Electrician in Culver City, CA | Milton The Electrician',
     description:
-      'Professional electrician serving Culver City, CA — electrical repair, panel upgrades, lighting installation, and more. Call Milton The Electrician at (424) 512-1540.',
+      'Professional electrician serving Culver City, CA — electrical repair, panel upgrades, lighting installation, and more. Call Milton The Electrician at (424) 437-1333.',
     h1: 'Electrician in Culver City, CA',
     intro:
       'Culver City has grown into one of LA\u2019s most dynamic neighborhoods — media studios, renovated 1940s tract homes, and new mixed-use buildings side by side. Milton The Electrician provides professional electrical services across Culver City, CA, from home office circuits to whole-home lighting updates.',
@@ -105,7 +105,7 @@ export const serviceAreas: ServiceArea[] = [
     faqs: [
       {
         q: 'Do you serve all of Culver City?',
-        a: 'We serve addresses throughout Culver City — call (424) 512-1540 to confirm availability for your address.',
+        a: 'We serve addresses throughout Culver City — call (424) 437-1333 to confirm availability for your address.',
       },
       {
         q: 'Can you add circuits for a home office or studio setup?',
@@ -126,7 +126,7 @@ export const serviceAreas: ServiceArea[] = [
     name: 'West Hollywood',
     title: 'Electrician in West Hollywood, CA | Milton The Electrician',
     description:
-      'Professional electrician serving West Hollywood, CA — electrical repair, lighting installation, panel work, and more. Call Milton The Electrician at (424) 512-1540.',
+      'Professional electrician serving West Hollywood, CA — electrical repair, lighting installation, panel work, and more. Call Milton The Electrician at (424) 437-1333.',
     h1: 'Electrician in West Hollywood, CA',
     intro:
       'West Hollywood packs character-dense condos, mid-century buildings, and design-forward homes into a compact, walkable city. Lighting design, smart controls, and updated panels are frequent requests here. Milton The Electrician provides professional electrical services throughout West Hollywood, CA.',
@@ -139,7 +139,7 @@ export const serviceAreas: ServiceArea[] = [
     faqs: [
       {
         q: 'Do you serve all of West Hollywood?',
-        a: 'We serve addresses throughout West Hollywood — call (424) 512-1540 to confirm availability for your address.',
+        a: 'We serve addresses throughout West Hollywood — call (424) 437-1333 to confirm availability for your address.',
       },
       {
         q: 'Do you work in condos and apartment buildings?',
@@ -160,7 +160,7 @@ export const serviceAreas: ServiceArea[] = [
     name: 'Koreatown',
     title: 'Electrician in Koreatown, Los Angeles | Milton The Electrician',
     description:
-      'Professional electrician serving Koreatown, Los Angeles — electrical repair, outlet work, lighting, panel service, and more. Call Milton The Electrician at (424) 512-1540.',
+      'Professional electrician serving Koreatown, Los Angeles — electrical repair, outlet work, lighting, panel service, and more. Call Milton The Electrician at (424) 437-1333.',
     h1: 'Electrician in Koreatown, Los Angeles',
     intro:
       'Koreatown is one of the densest neighborhoods in the country — high-rise condos, mid-century apartment buildings, and busy commercial corridors all sharing a few square miles. Milton The Electrician provides professional electrical services in Koreatown, Los Angeles, for condos, apartments, and the homes tucked between the boulevards.',
@@ -174,7 +174,7 @@ export const serviceAreas: ServiceArea[] = [
     faqs: [
       {
         q: 'Do you serve all of Koreatown?',
-        a: 'We serve addresses throughout Koreatown — call (424) 512-1540 to confirm availability for your address.',
+        a: 'We serve addresses throughout Koreatown — call (424) 437-1333 to confirm availability for your address.',
       },
       {
         q: 'Do you work in high-rise condo buildings?',
@@ -195,7 +195,7 @@ export const serviceAreas: ServiceArea[] = [
     name: 'Mid-City',
     title: 'Electrician in Mid-City, Los Angeles | Milton The Electrician',
     description:
-      'Professional electrician serving Mid-City Los Angeles — electrical repair, panel upgrades, wiring, lighting, and more. Call Milton The Electrician at (424) 512-1540.',
+      'Professional electrician serving Mid-City Los Angeles — electrical repair, panel upgrades, wiring, lighting, and more. Call Milton The Electrician at (424) 437-1333.',
     h1: 'Electrician in Mid-City, Los Angeles',
     intro:
       'Mid-City sits at the geographic heart of Los Angeles — 1920s Spanish homes, craftsman bungalows, and tree-lined streets minutes from everywhere. Milton The Electrician is based nearby on W Pico Blvd, and provides professional electrical services throughout Mid-City, Los Angeles.',
@@ -209,7 +209,7 @@ export const serviceAreas: ServiceArea[] = [
     faqs: [
       {
         q: 'Do you serve all of Mid-City?',
-        a: 'We serve addresses throughout Mid-City — call (424) 512-1540 to confirm availability for your address.',
+        a: 'We serve addresses throughout Mid-City — call (424) 437-1333 to confirm availability for your address.',
       },
       {
         q: 'Are you based near Mid-City?',
@@ -230,7 +230,7 @@ export const serviceAreas: ServiceArea[] = [
     name: 'Hancock Park',
     title: 'Electrician in Hancock Park, Los Angeles | Milton The Electrician',
     description:
-      'Professional electrician serving Hancock Park, Los Angeles — electrical repair, rewiring, panel upgrades, lighting, and more. Call Milton The Electrician at (424) 512-1540.',
+      'Professional electrician serving Hancock Park, Los Angeles — electrical repair, rewiring, panel upgrades, lighting, and more. Call Milton The Electrician at (424) 437-1333.',
     h1: 'Electrician in Hancock Park, Los Angeles',
     intro:
       'Hancock Park\u2019s 1920s and \u201930s estates are some of the most treasured homes in Los Angeles — and some of the most electrically challenged. Original wiring, beautiful but aging panels, and modern kitchen and climate demands all meet here. Milton The Electrician provides professional electrical services in Hancock Park, Los Angeles.',
@@ -244,7 +244,7 @@ export const serviceAreas: ServiceArea[] = [
     faqs: [
       {
         q: 'Do you serve all of Hancock Park?',
-        a: 'We serve addresses throughout Hancock Park — call (424) 512-1540 to confirm availability for your address.',
+        a: 'We serve addresses throughout Hancock Park — call (424) 437-1333 to confirm availability for your address.',
       },
       {
         q: 'Do you have experience with historic homes?',
@@ -265,7 +265,7 @@ export const serviceAreas: ServiceArea[] = [
     name: 'Century City',
     title: 'Electrician in Century City, Los Angeles | Milton The Electrician',
     description:
-      'Professional electrician serving Century City, Los Angeles — electrical repair, lighting, outlet work, EV chargers, and more. Call Milton The Electrician at (424) 512-1540.',
+      'Professional electrician serving Century City, Los Angeles — electrical repair, lighting, outlet work, EV chargers, and more. Call Milton The Electrician at (424) 437-1333.',
     h1: 'Electrician in Century City, Los Angeles',
     intro:
       'Century City\u2019s glass towers get the attention, but the high-rise condos around them are homes — with the same electrical needs as any house, plus building rules on top. Milton The Electrician provides professional electrical services in Century City, Los Angeles, for condos, apartments, and nearby homes.',
@@ -279,7 +279,7 @@ export const serviceAreas: ServiceArea[] = [
     faqs: [
       {
         q: 'Do you serve all of Century City?',
-        a: 'We serve addresses throughout Century City — call (424) 512-1540 to confirm availability for your address.',
+        a: 'We serve addresses throughout Century City — call (424) 437-1333 to confirm availability for your address.',
       },
       {
         q: 'Do you work in high-rise buildings?',
@@ -300,7 +300,7 @@ export const serviceAreas: ServiceArea[] = [
     name: 'Inglewood',
     title: 'Electrician in Inglewood, CA | Milton The Electrician',
     description:
-      'Professional electrician serving Inglewood, CA — electrical repair, panel upgrades, lighting, wiring, and more. Call Milton The Electrician at (424) 512-1540.',
+      'Professional electrician serving Inglewood, CA — electrical repair, panel upgrades, lighting, wiring, and more. Call Milton The Electrician at (424) 437-1333.',
     h1: 'Electrician in Inglewood, CA',
     intro:
       'Inglewood is one of LA\u2019s fastest-changing cities — new stadiums and transit alongside long-established neighborhoods of 1940s and \u201950s homes. Milton The Electrician provides professional electrical services throughout Inglewood, CA, from panel upgrades to outlet and lighting work.',
@@ -314,7 +314,7 @@ export const serviceAreas: ServiceArea[] = [
     faqs: [
       {
         q: 'Do you serve all of Inglewood?',
-        a: 'We serve addresses throughout Inglewood — call (424) 512-1540 to confirm availability for your address.',
+        a: 'We serve addresses throughout Inglewood — call (424) 437-1333 to confirm availability for your address.',
       },
       {
         q: 'Can you upgrade the panel in an older home?',
@@ -335,7 +335,7 @@ export const serviceAreas: ServiceArea[] = [
     name: 'West Los Angeles',
     title: 'Electrician in West Los Angeles | Milton The Electrician',
     description:
-      'Professional electrician serving West Los Angeles — electrical repair, lighting, panel service, EV chargers, and more. Call Milton The Electrician at (424) 512-1540.',
+      'Professional electrician serving West Los Angeles — electrical repair, lighting, panel service, EV chargers, and more. Call Milton The Electrician at (424) 437-1333.',
     h1: 'Electrician in West Los Angeles',
     intro:
       'West LA blends quiet residential streets with the energy of the Westside — mid-century apartments, updated bungalows, and families who have been here for generations. Milton The Electrician provides professional electrical services throughout West Los Angeles.',
@@ -349,7 +349,7 @@ export const serviceAreas: ServiceArea[] = [
     faqs: [
       {
         q: 'Do you serve all of West Los Angeles?',
-        a: 'We serve addresses throughout West Los Angeles — call (424) 512-1540 to confirm availability for your address.',
+        a: 'We serve addresses throughout West Los Angeles — call (424) 437-1333 to confirm availability for your address.',
       },
       {
         q: 'Do you work with apartment building owners?',

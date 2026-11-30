@@ -30,7 +30,7 @@ export const services: Service[] = [
     shortName: 'Electrical Repair',
     title: 'Electrical Repair in Los Angeles, CA | Milton The Electrician',
     description:
-      'Faulty outlets, flickering lights, tripping breakers? Milton The Electrician provides professional electrical repair across Los Angeles, CA. Call (424) 512-1540.',
+      'Faulty outlets, flickering lights, tripping breakers? Milton The Electrician provides professional electrical repair across Los Angeles, CA. Call (424) 437-1333.',
     h1: 'Electrical Repair in Los Angeles, CA',
     icon: 'wrench',
     intro:
@@ -76,7 +76,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: 'How fast can you get here for an electrical repair in Los Angeles?',
-        a: 'It depends on the day\u2019s schedule, so the quickest way to get an accurate answer is to call (424) 512-1540 directly. We prioritize clear communication about timing when you call.',
+        a: 'It depends on the day\u2019s schedule, so the quickest way to get an accurate answer is to call (424) 437-1333 directly. We prioritize clear communication about timing when you call.',
       },
       {
         q: 'Do you repair both homes and businesses?',
@@ -98,7 +98,7 @@ export const services: Service[] = [
     shortName: 'Electrical Installation',
     title: 'Electrical Installation in Los Angeles, CA | Milton The Electrician',
     description:
-      'New circuits, dedicated appliance lines, remodels and additions — Milton The Electrician handles professional electrical installation across Los Angeles. Call (424) 512-1540.',
+      'New circuits, dedicated appliance lines, remodels and additions — Milton The Electrician handles professional electrical installation across Los Angeles. Call (424) 437-1333.',
     h1: 'Electrical Installation in Los Angeles, CA',
     icon: 'zap',
     intro:
@@ -156,7 +156,7 @@ export const services: Service[] = [
       },
       {
         q: 'How much does electrical installation cost in Los Angeles?',
-        a: 'Cost depends on the scope — a single dedicated circuit is very different from wiring a whole addition. Call (424) 512-1540 for a straightforward quote on your specific project.',
+        a: 'Cost depends on the scope — a single dedicated circuit is very different from wiring a whole addition. Call (424) 437-1333 for a straightforward quote on your specific project.',
       },
     ],
   },
@@ -166,7 +166,7 @@ export const services: Service[] = [
     shortName: 'Circuit Breaker Repair',
     title: 'Circuit Breaker Repair in Los Angeles, CA | Milton The Electrician',
     description:
-      'Tripping, hot, or dead breakers? Milton The Electrician diagnoses and repairs circuit breakers and panels across Los Angeles. Call (424) 512-1540.',
+      'Tripping, hot, or dead breakers? Milton The Electrician diagnoses and repairs circuit breakers and panels across Los Angeles. Call (424) 437-1333.',
     h1: 'Circuit Breaker Repair in Los Angeles, CA',
     icon: 'toggle',
     intro:
@@ -234,7 +234,7 @@ export const services: Service[] = [
     shortName: 'Panel Upgrade',
     title: 'Electrical Panel Upgrade in Los Angeles, CA | Milton The Electrician',
     description:
-      'Fuse boxes, flickering, or not enough power for modern loads? Milton The Electrician upgrades electrical panels across Los Angeles, CA. Call (424) 512-1540.',
+      'Fuse boxes, flickering, or not enough power for modern loads? Milton The Electrician upgrades electrical panels across Los Angeles, CA. Call (424) 437-1333.',
     h1: 'Electrical Panel Upgrade in Los Angeles, CA',
     icon: 'panel',
     intro:
@@ -302,7 +302,7 @@ export const services: Service[] = [
     shortName: 'Outlet & Switch Repair',
     title: 'Outlet & Switch Repair in Los Angeles, CA | Milton The Electrician',
     description:
-      'Dead outlets, loose plugs, broken switches — Milton The Electrician repairs and replaces outlets and switches across Los Angeles, CA. Call (424) 512-1540.',
+      'Dead outlets, loose plugs, broken switches — Milton The Electrician repairs and replaces outlets and switches across Los Angeles, CA. Call (424) 437-1333.',
     h1: 'Outlet & Switch Repair in Los Angeles, CA',
     icon: 'plug',
     intro:
@@ -370,7 +370,7 @@ export const services: Service[] = [
     shortName: 'Lighting Installation',
     title: 'Lighting Installation in Los Angeles, CA | Milton The Electrician',
     description:
-      'Recessed lighting, chandeliers, under-cabinet and outdoor lighting — Milton The Electrician installs all types of lighting in Los Angeles, CA. Call (424) 512-1540.',
+      'Recessed lighting, chandeliers, under-cabinet and outdoor lighting — Milton The Electrician installs all types of lighting in Los Angeles, CA. Call (424) 437-1333.',
     h1: 'Lighting Installation in Los Angeles, CA',
     icon: 'lightbulb',
     intro:
@@ -438,7 +438,7 @@ export const services: Service[] = [
     shortName: 'Ceiling Fan Installation',
     title: 'Ceiling Fan Installation in Los Angeles, CA | Milton The Electrician',
     description:
-      'New fans, fan replacements, and fan-rated electrical boxes — Milton The Electrician installs ceiling fans across Los Angeles, CA. Call (424) 512-1540.',
+      'New fans, fan replacements, and fan-rated electrical boxes — Milton The Electrician installs ceiling fans across Los Angeles, CA. Call (424) 437-1333.',
     h1: 'Ceiling Fan Installation in Los Angeles, CA',
     icon: 'fan',
     intro:
@@ -488,7 +488,7 @@ export const services: Service[] = [
       },
       {
         q: 'How much does ceiling fan installation cost in Los Angeles?',
-        a: 'It depends on whether wiring exists, whether the box needs upgrading, and control options. Call (424) 512-1540 for a quote on your specific room.',
+        a: 'It depends on whether wiring exists, whether the box needs upgrading, and control options. Call (424) 437-1333 for a quote on your specific room.',
       },
       {
         q: 'Can you install a fan on a vaulted or high ceiling?',
@@ -506,7 +506,7 @@ export const services: Service[] = [
     shortName: 'EV Charger Installation',
     title: 'EV Charger Installation in Los Angeles, CA | Milton The Electrician',
     description:
-      'Level 2 home EV charger installation, dedicated circuits, and load calculations — Milton The Electrician installs EV chargers in Los Angeles, CA. Call (424) 512-1540.',
+      'Level 2 home EV charger installation, dedicated circuits, and load calculations — Milton The Electrician installs EV chargers in Los Angeles, CA. Call (424) 437-1333.',
     h1: 'EV Charger Installation in Los Angeles, CA',
     icon: 'ev',
     intro:
@@ -574,7 +574,7 @@ export const services: Service[] = [
     shortName: 'Electrical Wiring',
     title: 'Electrical Wiring Services in Los Angeles, CA | Milton The Electrician',
     description:
-      'Whole or partial rewires, knob-and-tube replacement, aluminum wiring correction — Milton The Electrician handles wiring projects in Los Angeles, CA. Call (424) 512-1540.',
+      'Whole or partial rewires, knob-and-tube replacement, aluminum wiring correction — Milton The Electrician handles wiring projects in Los Angeles, CA. Call (424) 437-1333.',
     h1: 'Electrical Wiring Services in Los Angeles, CA',
     icon: 'wires',
     intro:
@@ -642,7 +642,7 @@ export const services: Service[] = [
     shortName: 'Electrical Inspection',
     title: 'Electrical Inspection in Los Angeles, CA | Milton The Electrician',
     description:
-      'Escrow inspections, renovation planning, and safety check-ups — Milton The Electrician provides electrical inspections across Los Angeles, CA. Call (424) 512-1540.',
+      'Escrow inspections, renovation planning, and safety check-ups — Milton The Electrician provides electrical inspections across Los Angeles, CA. Call (424) 437-1333.',
     h1: 'Electrical Inspection in Los Angeles, CA',
     icon: 'inspect',
     intro:

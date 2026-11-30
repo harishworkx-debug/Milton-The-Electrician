@@ -6,7 +6,7 @@ export default function PrivacyPolicy() {
     <>
       <Seo
         title="Privacy Policy | Milton The Electrician"
-        description="Privacy policy for Milton The Electrician — how we handle information collected through our website. Call (424) 512-1540 for electrical services in Los Angeles, CA."
+        description="Privacy policy for Milton The Electrician — how we handle information collected through our website. Call (424) 437-1333 for electrical services in Los Angeles, CA."
         canonical="/privacy-policy"
         schema={[
           webPageSchema('Privacy Policy', 'Privacy policy for Milton The Electrician.', '/privacy-policy'),
@@ -65,13 +65,13 @@ export default function PrivacyPolicy() {
           <div>
             <h2 className="text-xl font-bold text-white mb-2">Your Choices</h2>
             <p>
-              You may request that we delete the contact information you provided by calling us at (424) 512-1540.
+              You may request that we delete the contact information you provided by calling us at (424) 437-1333.
             </p>
           </div>
           <div>
             <h2 className="text-xl font-bold text-white mb-2">Contact</h2>
             <p>
-              Questions about this policy? Call (424) 512-1540 or write to Milton The Electrician, 5151 W Pico Blvd
+              Questions about this policy? Call (424) 437-1333 or write to Milton The Electrician, 5151 W Pico Blvd
               #335, Los Angeles, CA 90019, United States.
             </p>
           </div>

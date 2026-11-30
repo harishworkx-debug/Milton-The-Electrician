@@ -35,12 +35,12 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contact Milton The Electrician | Los Angeles, CA | (424) 512-1540"
-        description="Contact Milton The Electrician in Los Angeles, CA. Call (424) 512-1540 for professional electrical service, or reach us at 5151 W Pico Blvd #335, Los Angeles, CA 90019."
+        title="Contact Milton The Electrician | Los Angeles, CA | (424) 437-1333"
+        description="Contact Milton The Electrician in Los Angeles, CA. Call (424) 437-1333 for professional electrical service, or reach us at 5151 W Pico Blvd #335, Los Angeles, CA 90019."
         canonical="/contact"
         schema={[
           localBusinessSchema(),
-          webPageSchema('Contact Milton The Electrician', 'Contact Milton The Electrician in Los Angeles, CA — call (424) 512-1540.', '/contact'),
+          webPageSchema('Contact Milton The Electrician', 'Contact Milton The Electrician in Los Angeles, CA — call (424) 437-1333.', '/contact'),
           breadcrumbSchema([
             { name: 'Home', url: '/' },
             { name: 'Contact', url: '/contact' },

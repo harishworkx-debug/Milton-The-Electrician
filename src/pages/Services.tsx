@@ -10,7 +10,7 @@ export default function Services() {
     <>
       <Seo
         title="Electrical Services in Los Angeles, CA | Milton The Electrician"
-        description="All electrical services from Milton The Electrician in Los Angeles, CA — repair, installation, panel upgrades, breaker repair, lighting, EV chargers, wiring, and inspections. Call (424) 512-1540."
+        description="All electrical services from Milton The Electrician in Los Angeles, CA — repair, installation, panel upgrades, breaker repair, lighting, EV chargers, wiring, and inspections. Call (424) 437-1333."
         canonical="/services"
         schema={[
           webPageSchema('Electrical Services in Los Angeles, CA', 'All electrical services from Milton The Electrician in Los Angeles, CA.', '/services'),
@@ -62,7 +62,7 @@ export default function Services() {
               href={PHONE_TEL}
               className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-yellow-400 text-slate-950 font-extrabold hover:bg-yellow-300 transition-colors"
             >
-              Call an Electrician: (424) 512-1540
+              Call an Electrician: (424) 437-1333
             </a>
           </div>
 

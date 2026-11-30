@@ -27,7 +27,7 @@ export default function About() {
     <>
       <Seo
         title="About Milton The Electrician | Los Angeles Electrician"
-        description="Learn about Milton The Electrician — a professional electrical contractor based in Los Angeles, CA, providing repairs, panel upgrades, lighting, and wiring services. Call (424) 512-1540."
+        description="Learn about Milton The Electrician — a professional electrical contractor based in Los Angeles, CA, providing repairs, panel upgrades, lighting, and wiring services. Call (424) 437-1333."
         canonical="/about"
         schema={[
           webPageSchema('About Milton The Electrician', 'About Milton The Electrician — professional electrical contractor in Los Angeles, CA.', '/about'),

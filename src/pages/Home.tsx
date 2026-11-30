@@ -10,7 +10,7 @@ import { SectionHeading, CallCta, FaqAccordion, GoogleMap, RatingBadge, ServiceC
 const homeFaqs = [
   {
     q: 'What areas does Milton The Electrician serve?',
-    a: 'Milton The Electrician is based in Los Angeles, CA and provides professional electrical services across the city and nearby communities. Call (424) 512-1540 to confirm service availability for your address.',
+    a: 'Milton The Electrician is based in Los Angeles, CA and provides professional electrical services across the city and nearby communities. Call (424) 437-1333 to confirm service availability for your address.',
   },
   {
     q: 'What electrical services do you offer?',
@@ -22,7 +22,7 @@ const homeFaqs = [
   },
   {
     q: 'How much does an electrician cost in Los Angeles?',
-    a: 'Cost depends on the scope of work. The most accurate way to get pricing for your specific job is to call (424) 512-1540 and describe what you need.',
+    a: 'Cost depends on the scope of work. The most accurate way to get pricing for your specific job is to call (424) 437-1333 and describe what you need.',
   },
   {
     q: 'Do you work on both homes and businesses?',
@@ -30,7 +30,7 @@ const homeFaqs = [
   },
   {
     q: 'How do I schedule electrical service?',
-    a: 'Just call (424) 512-1540. You will speak directly with us about your project, and we will find a time that works for you.',
+    a: 'Just call (424) 437-1333. You will speak directly with us about your project, and we will find a time that works for you.',
   },
 ];
 
@@ -61,7 +61,7 @@ const processSteps = [
   {
     step: '1',
     title: 'Call and Describe the Job',
-    desc: 'Call (424) 512-1540 and tell us what is happening — a dead outlet, a remodeling project, a new EV, or anything electrical in between.',
+    desc: 'Call (424) 437-1333 and tell us what is happening — a dead outlet, a remodeling project, a new EV, or anything electrical in between.',
   },
   {
     step: '2',
@@ -84,8 +84,8 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Electrician Los Angeles CA | Milton The Electrician | (424) 512-1540"
-        description="Milton The Electrician — professional electrical services in Los Angeles, CA. Electrical repair, panel upgrades, lighting installation, EV chargers, and more. 5.0-star rated. Call (424) 512-1540."
+        title="Electrician Los Angeles CA | Milton The Electrician | (424) 437-1333"
+        description="Milton The Electrician — professional electrical services in Los Angeles, CA. Electrical repair, panel upgrades, lighting installation, EV chargers, and more. 5.0-star rated. Call (424) 437-1333."
         canonical="/"
         schema={[localBusinessSchema(), websiteSchema(), breadcrumbSchema([{ name: 'Home', url: '/' }])]}
       />

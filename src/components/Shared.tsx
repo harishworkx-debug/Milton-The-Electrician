@@ -88,7 +88,7 @@ export function CallCta({
           className="inline-flex items-center justify-center gap-3 px-9 py-4.5 sm:px-10 sm:py-5 rounded-2xl bg-yellow-400 text-slate-950 font-black text-lg sm:text-2xl tracking-tight shadow-2xl shadow-yellow-400/20 hover:bg-yellow-300 hover:scale-[1.03] active:scale-95 transition-all group"
         >
           <PhoneCall className="w-6 h-6 sm:w-7 sm:h-7 fill-slate-950 group-hover:rotate-12 transition-transform" />
-          Call (424) 512-1540
+          Call (424) 437-1333
         </a>
         <p className="text-slate-400 text-xs sm:text-sm mt-5">
           Speak directly with Milton about your electrical project in Los Angeles.

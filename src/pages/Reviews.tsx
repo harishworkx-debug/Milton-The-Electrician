@@ -10,7 +10,7 @@ export default function Reviews() {
     <>
       <Seo
         title="Reviews | Milton The Electrician — Los Angeles Electrician"
-        description="Read verified 5.0-star Google reviews for Milton The Electrician in Los Angeles, CA. Prompt, professional, and meticulous electrical work. Call (424) 512-1540."
+        description="Read verified 5.0-star Google reviews for Milton The Electrician in Los Angeles, CA. Prompt, professional, and meticulous electrical work. Call (424) 437-1333."
         canonical="/reviews"
         schema={[
           webPageSchema('Reviews — Milton The Electrician', 'Verified Google reviews for Milton The Electrician in Los Angeles, CA.', '/reviews'),

@@ -6,7 +6,7 @@ export default function Terms() {
     <>
       <Seo
         title="Terms and Conditions | Milton The Electrician"
-        description="Terms and conditions for the Milton The Electrician website and electrical services in Los Angeles, CA. Call (424) 512-1540."
+        description="Terms and conditions for the Milton The Electrician website and electrical services in Los Angeles, CA. Call (424) 437-1333."
         canonical="/terms-and-conditions"
         schema={[
           webPageSchema('Terms and Conditions', 'Terms and conditions for Milton The Electrician.', '/terms-and-conditions'),
@@ -45,7 +45,7 @@ export default function Terms() {
             <h2 className="text-xl font-bold text-white mb-2">Service Availability</h2>
             <p>
               Service availability varies by location and schedule. Listing a community on this website does not
-              guarantee service to every address in that community. Call (424) 512-1540 to confirm availability for
+              guarantee service to every address in that community. Call (424) 437-1333 to confirm availability for
               your address.
             </p>
           </div>
@@ -73,7 +73,7 @@ export default function Terms() {
           <div>
             <h2 className="text-xl font-bold text-white mb-2">Contact</h2>
             <p>
-              Questions about these terms? Call (424) 512-1540 or write to Milton The Electrician, 5151 W Pico Blvd
+              Questions about these terms? Call (424) 437-1333 or write to Milton The Electrician, 5151 W Pico Blvd
               #335, Los Angeles, CA 90019, United States.
             </p>
           </div>

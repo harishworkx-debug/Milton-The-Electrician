@@ -69,7 +69,7 @@ export function localBusinessSchema() {
     '@id': `${SITE_URL}/#business`,
     name: 'Milton The Electrician',
     url: SITE_URL,
-    telephone: '+1-424-512-1540',
+    telephone: '+1-424-437-1333',
     address: {
       '@type': 'PostalAddress',
       streetAddress: '5151 W Pico Blvd #335',
